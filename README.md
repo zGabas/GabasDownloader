@@ -5,5 +5,6 @@
 ------------------------------------------------------------------------------
 | 2026 gabinha
 | Baixe de sites confiaveis, como Github (zgabas/Gabasdownloader) ou a CDN do Gabas (https://gabriel.polarntt.sbs/gbdw.exe);
-| Não baixe de sites que não estao listados aqui!;
+| Não baixe de sites que não estao listados aqui!
+
 | OBS: O MESMO SÓ BAIXA ARQUIVOS DO YOUTUBE, COMO PLAYLISTS, ETC. MAS RETIRE A TAG ?si DO LINK SE NAO O PROGRAMA QUEBRA!
